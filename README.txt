@@ -1,0 +1,1 @@
+Upload all project files including .github/workflows/build.yml to a GitHub repository. Actions > Build APK > Run workflow. Download KADR-PULS-APK artifact and extract app-debug.apk. Backend must accept HTTPS JSON POST and return video_url. CORS must allow https://appassets.androidplatform.net. No GPU backend is included. Build not tested locally.
